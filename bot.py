@@ -2,8 +2,8 @@
 #  HOSTING BOTU - ÇOKLU BOT (MAX 10) - BUTONLU
 #  Token ve ID'yi aşağıdaki 2 satıra yaz.
 # =========================================================
-BOT_TOKEN = "7882714192:AAEjW4q0bMekWR1gzox-SxUeiEH_tSuRJgM"
-ALLOWED_USER_ID = 8984033559
+BOT_TOKEN = "9132394791:AAG5MxaHqZL-mLhQLn_dViuPqGqjRUxNv_Q"
+ALLOWED_USER_ID = 8968240637
 # =========================================================
 
 import os
